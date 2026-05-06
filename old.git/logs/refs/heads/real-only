@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 e65f40093198fc2a57bac14d8f86b96f552ba1eb OpenClawKuph <openclawmorgan@gmail.com> 1777079907 -0500	branch: Created from main
+e65f40093198fc2a57bac14d8f86b96f552ba1eb 3c025442e51f2e2ac5b2b29e0400a7e5b1e415ba OpenClawKuph <openclawmorgan@gmail.com> 1777131582 -0500	commit: Real migration complete
+3c025442e51f2e2ac5b2b29e0400a7e5b1e415ba 56798d46a23fc98158774f9ad6f84dac1fbe8587 OpenClawKuph <openclawmorgan@gmail.com> 1777165734 -0500	commit: Teach pose & initial pick & place

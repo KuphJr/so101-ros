@@ -1,0 +1,14 @@
+0000000000000000000000000000000000000000 93bbac325618d5498fe93995d654db45d4a3c7b0 OpenClawKuph <openclawmorgan@gmail.com> 1776554947 -0500	clone: from https://github.com/OpenClawKuph/so101_playground.git
+93bbac325618d5498fe93995d654db45d4a3c7b0 9cffa41c4f499e1c592c0eeda485ebd5b3796235 OpenClawKuph <openclawmorgan@gmail.com> 1776636012 -0500	commit: Initial joint movement demo complete
+9cffa41c4f499e1c592c0eeda485ebd5b3796235 3b4df26d79c55ecd035dd3663ea59bcfcc9ebf96 OpenClawKuph <openclawmorgan@gmail.com> 1776647278 -0500	commit: Added simple joint read command
+3b4df26d79c55ecd035dd3663ea59bcfcc9ebf96 c8348d072cfd26e736082129d06717c0b9519dc8 OpenClawKuph <openclawmorgan@gmail.com> 1776718399 -0500	commit: Added sim vs real env var switch
+c8348d072cfd26e736082129d06717c0b9519dc8 e60bba891ae80ea1a7340bd004f8a7b1b66eb3f8 OpenClawKuph <openclawmorgan@gmail.com> 1776990242 -0500	commit: WIP
+e60bba891ae80ea1a7340bd004f8a7b1b66eb3f8 17a86c998dafcae85549ea2cc5d6ffe233cebbbc OpenClawKuph <openclawmorgan@gmail.com> 1776995198 -0500	commit: wip
+17a86c998dafcae85549ea2cc5d6ffe233cebbbc 82e491cc87c7ba6ca7cfd0f3e89b3e9802300427 OpenClawKuph <openclawmorgan@gmail.com> 1777053848 -0500	commit: Pose movement starting to work
+82e491cc87c7ba6ca7cfd0f3e89b3e9802300427 2cc20ee2069d0eb41e26474bf95aac0335f90f2c OpenClawKuph <openclawmorgan@gmail.com> 1777069087 -0500	commit: Move over blocks
+2cc20ee2069d0eb41e26474bf95aac0335f90f2c e65f40093198fc2a57bac14d8f86b96f552ba1eb OpenClawKuph <openclawmorgan@gmail.com> 1777072428 -0500	commit: Move gripper
+e65f40093198fc2a57bac14d8f86b96f552ba1eb e65f40093198fc2a57bac14d8f86b96f552ba1eb OpenClawKuph <openclawmorgan@gmail.com> 1777079907 -0500	checkout: moving from main to real-only
+e65f40093198fc2a57bac14d8f86b96f552ba1eb 3c025442e51f2e2ac5b2b29e0400a7e5b1e415ba OpenClawKuph <openclawmorgan@gmail.com> 1777131582 -0500	commit: Real migration complete
+3c025442e51f2e2ac5b2b29e0400a7e5b1e415ba 56798d46a23fc98158774f9ad6f84dac1fbe8587 OpenClawKuph <openclawmorgan@gmail.com> 1777165734 -0500	commit: Teach pose & initial pick & place
+56798d46a23fc98158774f9ad6f84dac1fbe8587 e65f40093198fc2a57bac14d8f86b96f552ba1eb OpenClawKuph <openclawmorgan@gmail.com> 1778037559 -0500	checkout: moving from real-only to main
+e65f40093198fc2a57bac14d8f86b96f552ba1eb 56798d46a23fc98158774f9ad6f84dac1fbe8587 OpenClawKuph <openclawmorgan@gmail.com> 1778037560 -0500	checkout: moving from main to real-only
